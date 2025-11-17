@@ -45,7 +45,12 @@ async function fetchAndSendApartments() {
     const response = await axios.get(
       "https://lalafo.kg/api/search/v3/feed/search",
       {
-        headers: { "User-Agent": "Mozilla/5.0", device: "pc" },
+        headers: {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+          "Accept": "application/json, text/plain, */*",
+          "Accept-Language": "ru-RU,ru;q=0.9",
+          "Referer": "https://lalafo.kg/"
+        },
         params: {
           expand: "url",
           "per-page": 50,
@@ -74,7 +79,12 @@ async function fetchApartmentDetailsAndSend(adId) {
     const response = await axios.get(
       `https://lalafo.kg/api/search/v3/feed/details/${adId}?expand=url`,
       {
-        headers: { "User-Agent": "Mozilla/5.0", device: "pc" },
+        headers: {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+          "Accept": "application/json, text/plain, */*",
+          "Accept-Language": "ru-RU,ru;q=0.9",
+          "Referer": "https://lalafo.kg/"
+        },
       }
     );
 
